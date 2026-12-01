@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-home-care-peeling-retinol-cleansing-brush-massager",
+      "title": "춘천 편평사마귀가 있을 때 각질제거 필링·레티놀·클렌징 브러시, 계속 써도 될까요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀가 생긴 뒤에도 AHA·BHA 필링, 레티놀, 진동 클렌징 브러시, 얼굴 마사지기를 그대로 써도 될까요? 줄일 관리와 이어갈 관리, 도구 위생, 시술 전후 중단·재개 시점을 정리했습니다.",
+      "image": "assets/images/doctor-kim.jpg",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02"
+    },
+    {
       "slug": "flat-wart-laser-redness-brown-marks-pigmentation",
       "title": "춘천 편평사마귀 레이저 제거 후 남은 붉은기·갈색 자국, 언제 옅어지고 어떻게 관리하나요?",
       "category": "편평사마귀",
