@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-laser-aftercare-daily-life-return-timing",
+      "title": "춘천 편평사마귀 레이저 제거 후 세안·화장·운동·사우나·음주는 언제부터 다시 해도 되나요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀 레이저 시술 다음 날 세수와 화장은 해도 될까요? 운동·사우나·찜질방·술자리처럼 땀과 열, 마찰이 생기는 일상을 언제부터 다시 시작하면 좋은지 재생밴드·재생연고 마무리 방식에 따라 정리했습니다.",
+      "image": "assets/images/doctor-kim.jpg",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07"
+    },
+    {
       "slug": "flat-wart-many-lesions-staged-treatment-plan",
       "title": "춘천 편평사마귀가 수십 개일 때, 한 번에 제거하나요 아니면 나눠서 하나요?",
       "category": "편평사마귀",
