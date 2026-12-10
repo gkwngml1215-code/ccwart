@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-picking-tweezers-self-removal-risk",
+      "title": "춘천 편평사마귀, 손톱·족집게·바늘로 직접 떼어 내면 어떤 일이 생길 수 있나요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀를 손톱이나 족집게, 바늘로 직접 떼어 내면 뜯긴 상처를 통해 주변으로 번지거나 흉과 갈색 자국이 남을 수 있습니다. 스스로 떼어 낼 때의 위험과 이미 뜯었을 때의 관리, 진료실에서의 제거 방법을 정리했습니다.",
+      "image": "assets/images/doctor-kim.jpg",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11"
+    },
+    {
       "slug": "flat-wart-natural-regression-watch-or-treat",
       "title": "춘천 편평사마귀, 저절로 없어지기도 하나요? 지켜봐도 되는 경우와 치료를 시작할 때는 언제일까요?",
       "category": "편평사마귀",
