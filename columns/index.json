@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-important-event-wedding-interview-removal-timing",
+      "title": "춘천 편평사마귀, 결혼식·졸업사진·면접·여행 같은 중요한 일정 전에는 언제 제거하는 것이 좋을까요?",
+      "category": "편평사마귀",
+      "cardSummary": "결혼식, 졸업사진, 면접, 연말 모임, 여행을 앞두고 편평사마귀를 정리하고 싶다면 언제 시작해야 할까요? 가장 이른 촬영일을 기준으로 거꾸로 계산하는 법, 남은 기간별 선택, 일정별로 더 챙길 점을 정리했습니다.",
+      "image": "assets/images/doctor-kim.jpg",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16"
+    },
+    {
       "slug": "flat-wart-foundation-concealer-makeup-tool-hygiene",
       "title": "춘천 편평사마귀, 파운데이션·컨실러로 가려도 될까요? 퍼프·브러시는 어떻게 관리하나요?",
       "category": "편평사마귀",
