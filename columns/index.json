@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-early-signs-first-bumps-when-to-see-doctor",
+      "title": "춘천 편평사마귀 초기 신호, 처음 한두 개 보일 때 어떤 모양이고 언제 진료받아야 하나요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀가 처음 한두 개 생길 때 보이는 모양과 잘 생기는 자리, 좁쌀여드름·비립종·잡티와 구별하는 점, 지켜봐도 되는 경우와 진료를 권하는 경우를 정리했습니다.",
+      "image": "assets/images/doctor-kim.jpg",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21"
+    },
+    {
       "slug": "flat-wart-atopic-dermatitis-sensitive-dry-skin-barrier",
       "title": "춘천 편평사마귀, 아토피 피부염이 있으면 더 잘 번지나요? 민감한 피부는 어떻게 관리하나요?",
       "category": "편평사마귀",
