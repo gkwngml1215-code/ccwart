@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-vs-common-wart-plantar-wart-differences-treatment",
+      "title": "춘천 편평사마귀 vs 보통사마귀·발바닥 사마귀, 무엇이 다르고 치료는 어떻게 달라지나요?",
+      "category": "편평사마귀",
+      "cardSummary": "얼굴의 편평사마귀와 손의 보통사마귀, 발바닥 사마귀는 같은 HPV에서 시작하지만 생기는 자리·모양·옮는 경로가 다릅니다. 겉모습 구별법과 종류별로 치료를 다르게 고르는 이유를 정리했습니다.",
+      "image": "assets/images/doctor-kim.jpg",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25"
+    },
+    {
       "slug": "flat-wart-folk-remedy-job-tears-tea-tree-vinegar-otc-ointment",
       "title": "춘천 편평사마귀, 율무·티트리오일·사과식초 같은 민간요법이나 약국 사마귀 연고를 발라도 될까요?",
       "category": "편평사마귀",
