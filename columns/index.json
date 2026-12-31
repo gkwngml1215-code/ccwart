@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-skincare-shop-peel-aesthetic-procedure-timing",
+      "title": "춘천 편평사마귀 치료 중, 피부관리실 관리·필링·다른 미용 시술은 언제 받아도 될까요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀 치료 기간에 피부관리실 압출·마사지, 케미컬 필링, 레이저 토닝·주사 시술 같은 다른 미용 시술은 언제 받아도 되는지 치료 전·치료 중·치료 후로 나누어 정리했습니다.",
+      "image": "assets/images/doctor-kim.jpg",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01"
+    },
+    {
       "slug": "flat-wart-trunk-chest-back-belly-bra-strap-towel-friction",
       "title": "춘천 가슴·등·배 편평사마귀, 속옷 끈·가방끈·벨트 마찰과 때밀이 때문에 번질 수 있나요?",
       "category": "편평사마귀",
